@@ -116,3 +116,8 @@ fleet-doc-agent/
 ├── RESULTS.md          # Full test report
 └── README.md
 ```
+<img width="1280" height="800" alt="Screenshot 2026-06-19 at 1 03 28 PM" src="https://github.com/user-attachments/assets/7b418576-bafc-4677-91c7-d9c9dbae7168" />
+
+
+
+
