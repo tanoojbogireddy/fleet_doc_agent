@@ -1,0 +1,11 @@
+{
+  "source_file": "document_024",
+  "truck_number": "6",
+  "trailer_id": null,
+  "driver_name": "Ramon Castillo",
+  "date": "2023-04-22",
+  "cost_amount": null,
+  "vendor_company": null,
+  "document_type": "cdl_license",
+  "summary": "CDL License for Ramon Castillo (Fleet 6)"
+}

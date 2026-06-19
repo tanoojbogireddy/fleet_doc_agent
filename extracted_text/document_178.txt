@@ -1,0 +1,57 @@
+Form
+2 2 9 0
+(Rev. July 2025)
+Department of the Treasury
+Internal Revenue ServiceHeavy Highway Vehicle Use Tax Return
+For the period July 1, 2025, through June 30, 2026
+▸ Attach both copies of Schedule 1 to this return. ▸  Go to www.irs.gov/Form2290 for instructions.OMB No.
+1 5 4 5 - 0 1 4 3
+Type or print
+your name,
+address, and
+EIN.
+Name
+Sunflower Freight Lines LLCEmployer identiﬁcation number (EIN)
+48-3927145
+Address (number, street, and room or suite no.)
+4180 S West St, Wichita, KS 67217First used month (enter as MMYYYY)
+July 2025
+Tax period
+July 2025 through June 2026
+Check if applicable:  Address change  Amended return  VIN correction  Final return  Suspended-vehicles credit
+Part I — Figuring the Tax
+1Were vehicles reported on Form 2290 used during the period shown above? Enter the month of ﬁrst use shown in this
+return.July 2025
+2Tax. Total from Form 2290, page 2, column (4) — 16 taxable vehicle(s) at the annual highway use tax rate. $8,800.00
+3Additional tax from increase in taxable gross weight (from line worksheet) $0.00
+4Total tax. Add lines 2 and 3 $8,800.00
+5Credits $0.00
+6Balance due. Subtract line 5 from line 4. This is the amount you owe. Pay using EFTPS, EFW, or credit/debit card.$8,800.00
+Part II — Statement in Support of Suspension: none claimed for this period. Schedule 1, Form 2290 (Rev. 7-2025)   Cat. No. 11250O
+Signature — Under penalties of perjury, I declare this return is true, correct, and complete. Date EIN — 48-3927145
+Form 2290 (Rev. 7-2025) — Sunﬂower Freight Lines LLC — Wichita, KS   |   Document F2290-MASTER-2025   |   As of June 18, 2026(Rev. July 2025)   OMB No. 1545-0143 Schedule 1 (Form 2290) — Schedule of Heavy Highway Vehicles
+Name (as shown on Form 2290)
+Sunflower Freight Lines LLCEIN
+48-3927145Month of ﬁrst use
+July 2025
+Line Vehicle Identiﬁcation Number (VIN) Category Taxable Gross W eight Tax
+13AKJHHDR8JSJL9921 WOver 75,000 lbs $550.00
+21XPBD49X7KD418803 WOver 75,000 lbs $550.00
+33HSDZAPR7GN145782 WOver 75,000 lbs $550.00
+41XKYD49X0LJ413456 WOver 75,000 lbs $550.00
+54V4NC9EH7HN982340 WOver 75,000 lbs $550.00
+63AKJHHDR1KSKM4407 WOver 75,000 lbs $550.00
+71XPBD49X3MD629118 WOver 75,000 lbs $550.00
+84V4NC9EH5JN771905 WOver 75,000 lbs $550.00
+93AKJHHDR4LSMA2261 WOver 75,000 lbs $550.00
+101XKYD49X9KJ388214 WOver 75,000 lbs $550.00
+113HSDZAPR5MN211570 WOver 75,000 lbs $550.00
+121M1AN4GY8HM018442 WOver 75,000 lbs $550.00
+134V4NC9EH2LN830456 WOver 75,000 lbs $550.00
+143AKJHHDR9NSNT8810 WOver 75,000 lbs $550.00
+151XPBD49X6JD355097 WOver 75,000 lbs $550.00
+161XKYD49X1MJ402665 WOver 75,000 lbs $550.00
+Count of vehicles reported   ▸ 16 Total tax ▸ $8,800.00
+RECEIVED
+08/14/2025
+RECEIVED 08/14/2025 — IRS e-File —SUBMISSION 20251KS887402

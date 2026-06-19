@@ -1,0 +1,11 @@
+{
+  "source_file": "document_193",
+  "truck_number": "63",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2021-10-20",
+  "cost_amount": 10.0,
+  "vendor_company": null,
+  "document_type": "title",
+  "summary": "Title for Truck 63"
+}

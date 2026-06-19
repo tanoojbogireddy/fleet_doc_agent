@@ -1,0 +1,11 @@
+{
+  "source_file": "document_069",
+  "truck_number": "19",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-07-14",
+  "cost_amount": 25700.0,
+  "vendor_company": "Cummins Sales and Service",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 19"
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "document_072",
+  "truck_number": "51",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-11-19",
+  "cost_amount": 4040.0,
+  "vendor_company": "TRUCK TIRE & SERVICE CENTERINVOICE",
+  "document_type": "fuel_record",
+  "summary": "Fuel Record for Truck 51"
+}

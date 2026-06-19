@@ -1,0 +1,11 @@
+{
+  "source_file": "document_112",
+  "truck_number": "58",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-12-08",
+  "cost_amount": 1262.0,
+  "vendor_company": "Southern Tire Mart",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 58"
+}

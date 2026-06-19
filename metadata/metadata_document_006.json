@@ -1,0 +1,11 @@
+{
+  "source_file": "document_006",
+  "truck_number": "28",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2022-11-30",
+  "cost_amount": 99500.0,
+  "vendor_company": null,
+  "document_type": "bill_of_sale",
+  "summary": "Bill Of Sale for Truck 28"
+}

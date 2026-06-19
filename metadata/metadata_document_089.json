@@ -1,0 +1,11 @@
+{
+  "source_file": "document_089",
+  "truck_number": "47",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-05-25",
+  "cost_amount": 922.0,
+  "vendor_company": "TRUCK TIRE & SERVICE CENTERINVOICE",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 47"
+}

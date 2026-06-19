@@ -1,0 +1,11 @@
+{
+  "source_file": "document_145",
+  "truck_number": "9",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-12-28",
+  "cost_amount": 1278.0,
+  "vendor_company": "Wichita Brake & Parts Co",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 9"
+}

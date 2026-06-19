@@ -1,0 +1,76 @@
+All miles & gallons rounded to whole units. Credit amounts shown in parentheses.KANSASKANSAS DEPARTMENT OF REVENUE
+INTERNATIONAL FUEL TAX AGREEMENT (IFTA)
+Quarterly Fuel Use Tax Return
+Base Jurisdiction: Kansas — File one return for all qualiﬁed motor vehicles in your ﬂeet.Form
+M F ‑ 8 5
+(Rev. 1‑2026)
+Diesel
+LICENSEE (NAME OF REGISTRANT)
+Sunﬂower Freight Lines LLCIFTA ACCOUNT NO.
+KS-IFTA-486 2291BASE JURISDICTION
+Kansas
+MAILING ADDRESS
+4180 S West St, Wichita, KS 67217REPORTING QUARTER
+2025 Q3TAX PERIOD COVERED
+July 1 – September 30,
+2025
+USDOT / FEIN OF LICENSEE
+3429187  /  48-3927145RETURN DUE DATE
+October 31, 2025DATE FILED / RECEIVED
+October 22, 2025
+SCHEDULE 1 — FUEL TAX COMPUTATION BY JURISDICTION (DIESEL)
+( A )
+JURISDICTION( B )
+TOTAL MILES( C )
+TAXABLE MILES( D )
+TAXABLE GALLONS( E )
+NET TAXABLE GAL( F )
+TAX RATE( G )
+TAX / (CREDIT) DUE
+KS 1 1 1 , 3 9 3 1 1 1 , 3 9 3 1 7 , 3 7 9 ( 1 ) 0 . 2 6 0 0 ( $ 0 . 2 6 )
+OK 8 2 , 3 3 4 8 2 , 3 3 4 1 2 , 8 4 5 0 0 . 1 9 0 0 $ - 0 . 0 0
+TX 1 0 1 , 7 0 6 1 0 1 , 7 0 6 1 5 , 8 6 8 ( 1 ) 0 . 2 0 0 0 ( $ 0 . 2 0 )
+MO 7 7 , 4 9 1 7 7 , 4 9 1 1 2 , 0 9 0 ( 1 ) 0 . 2 7 0 0 ( $ 0 . 2 7 )
+NE 4 8 , 4 3 2 4 8 , 4 3 2 7 , 5 5 6 0 0 . 2 9 8 0 $ - 0 . 0 0
+CO 3 8 , 7 4 5 3 8 , 7 4 5 6 , 0 4 5 ( 1 ) 0 . 2 3 5 0 ( $ 0 . 2 3 )
+AR 2 4 , 2 1 6 2 4 , 2 1 6 3 , 7 7 8 0 0 . 2 8 5 0 $ - 0 . 0 0
+TOTALS 484,316 484,316 75,560 — XXXX ($0.96)
+QUALIFIED VEHICLES THIS QUARTER
+UNIT VIN MILES FUEL GAL
+63AKJHHDR8JSJL9921 32,325 5,051
+121XPBD49X7KD418803 28,572 4,329
+193HSDZAPR7GN145782 29,648 4,492
+371XKYD49X0LJ413456 30,367 4,898
+514V4NC9EH7HN982340 32,574 5,170
+623AKJHHDR1KSKM4407 28,373 4,576
+841XPBD49X3MD629118 27,719 4,400
+94V4NC9EH5JN771905 30,057 4,696
+143AKJHHDR4LSMA2261 32,902 5,141
+211XKYD49X9KJ388214 30,971 4,916
+283HSDZAPR5MN211570 31,938 4,767
+331M1AN4GY8HM018442 29,210 4,426
+444V4NC9EH2LN830456 29,196 4,709
+583AKJHHDR9NSNT8810 28,099 4,532
+771XPBD49X6JD355097 29,993 4,477
+881XKYD49X1MJ402665 32,372 4,980
+Representative units shown. Mileage and fuel detail for all qualiﬁed motor vehicles in the ﬂeet
+are retained in the IFT A records of Sunﬂower Freight Lines LLC and available on audit.RETURN SUMMARY & REMITTANCE
+Total tax / (credit) due — all
+jurisdictions($0.96)
+Penalty (late ﬁling / payment) $0.00
+Interest $0.00
+BALANCE DUE ( $ 0 . 9 6 )
+Average Fleet Fuel Mileage
+(total miles ÷ total gallons)6.41 MPG
+Make remittance payable to Kansas Department of Revenue . A
+return is required even when no operations occurred during the
+quarter .
+Under penalties provided by law, I certify that I have examined this return, including all accompanying schedules and statements, and to the best of my knowledge and belief it is
+true, correct, and complete, and that the fuel use tax reported herein for all member jurisdictions is properly accounted for under the International Fuel Tax Agreement.
+SIGNATURE OF LICENSEE OR AUTHORIZED OFFICER TITLE — MANAGING MEMBER DATE — 10/22/2025TELEPHONE
+(316) 555-0142
+Form MF‑85 (Rev. 1‑2026) — Kansas Department of Revenue, Motor Fuel / IFTA Unit, PO Box 750680, Topeka, KS 66675‑0680 Doc IFTA-2025Q3  |  2025 Q3  |  As of June 18, 2026
+RECEIVED
+10/22/2025
+KANSAS DEPT OF REVENUE
+MOTOR FUEL — IFTA UNIT

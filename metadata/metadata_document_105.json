@@ -1,0 +1,11 @@
+{
+  "source_file": "document_105",
+  "truck_number": "9",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-09-15",
+  "cost_amount": 413.0,
+  "vendor_company": "Roadrunner Parts Supply",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 9"
+}

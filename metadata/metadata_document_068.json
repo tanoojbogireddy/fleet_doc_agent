@@ -1,0 +1,11 @@
+{
+  "source_file": "document_068",
+  "truck_number": "62",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2026-05-03",
+  "cost_amount": 720.0,
+  "vendor_company": "Wichita Brake & Parts Co INVOICE",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 62"
+}

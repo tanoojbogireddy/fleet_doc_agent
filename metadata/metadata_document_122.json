@@ -1,0 +1,11 @@
+{
+  "source_file": "document_122",
+  "truck_number": "14",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2026-01-28",
+  "cost_amount": 215.0,
+  "vendor_company": "TA Truck Service #45",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 14"
+}

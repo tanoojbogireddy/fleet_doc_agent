@@ -1,0 +1,11 @@
+{
+  "source_file": "document_063",
+  "truck_number": "14",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2022-09-12",
+  "cost_amount": 2185.0,
+  "vendor_company": null,
+  "document_type": "lease",
+  "summary": "Lease for Truck 14"
+}

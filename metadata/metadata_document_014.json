@@ -1,0 +1,11 @@
+{
+  "source_file": "document_014",
+  "truck_number": "62",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2021-11-15",
+  "cost_amount": 74000.0,
+  "vendor_company": "Plains Truck Exchange LLC",
+  "document_type": "bill_of_sale",
+  "summary": "Bill Of Sale for Truck 62"
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "document_096",
+  "truck_number": "14",
+  "trailer_id": null,
+  "driver_name": null,
+  "date": "2025-12-14",
+  "cost_amount": 377.0,
+  "vendor_company": "Petro Stopping Center",
+  "document_type": "maintenance_log",
+  "summary": "Maintenance Log for Truck 14"
+}
